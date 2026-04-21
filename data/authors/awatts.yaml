@@ -1,0 +1,87 @@
+schema: hugoblox/author/v1
+slug: awatts
+is_owner: true
+name:
+  display: Andrew Watts
+  given: Andrew
+  family: Watts
+postnominals: []
+status:
+  icon: "💻"  # Emoji shown on avatar badge: 💻 developer, 🎨 designer, 🚀 startup, 🔬 researcher, 🎓 student
+role: Research Data Engineer
+email: andrew_watts@urmc.rochester.edu
+bio: |
+  Your humble narrator. Bio TK TK TK
+
+affiliations:
+  - name: Clinical & Translational Science Institute - University of Rochester Medical Center
+    url: https://www.urmc.rochester.edu/clinical-translational-science-institute
+
+links:
+  - icon: at-symbol
+    url: mailto:andrew_watts@urmc.rochester.edu
+    label: E-mail Me
+  - icon: brands/orcid
+    url: https://orcid.org/0000-0001-9144-6494
+  - icon: brands/github
+    url: https://github.com/awatts
+  - icon: brands/bitbucket
+    url:  https://bitbucket.org/awatts
+
+interests:
+  - Open Source
+
+education:
+  - degree: B.A. Linguistics and Computer Science & Engineering
+    institution: The Ohio State University
+    start: 2001-07-01
+    end: 2005-06-06
+    summary: |
+      Computational linguistics and AI focused double major
+  - degree: M.A. Linguistics
+    institution: The Ohio State University
+    start: 2005-07-01
+    end: 2006-06-06
+    summary: |
+      Computational linguistics focused completion of Linguistics BA/MA
+
+experience:
+  - role: Research Data Engineer II
+    org: RDIA Group, CTSI, University of Rochester Medical Center
+    start: 2018-11-12
+    summary: |
+      TK TK TK
+  - role: Laboratory Technician IV
+    org: Brain and Cognitive Sciences Department, University of Rochester
+    url: https://www.sas.rochester.edu/bcs/
+    start: 2007-04-07
+    end: 2018-11-09
+    summary: |
+      Programming and lab management
+
+skills: []
+#   - name: Development
+#     items:
+#       - label: TypeScript
+#         level: 5
+#       - label: React
+#         level: 5
+#       - label: Node.js
+#         level: 5
+#       - label: Python
+#         level: 4
+#   - name: DevOps
+#     items:
+#       - label: Docker
+#         level: 4
+#       - label: AWS
+#         level: 4
+#       - label: CI/CD
+#         level: 5
+
+languages:
+  - name: English
+    level: 5
+    label: Native
+
+awards: []

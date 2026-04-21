@@ -3,6 +3,10 @@
 # Documentation: https://wowchemy.com/docs/
 # This file is formatted using YAML syntax - learn more at https://learnxinyminutes.com/docs/yaml/
 
+hugoblox:
+  theme:
+    mode: system    # light | dark | system (follows OS)
+    pack: "default"
 # Appearance
 
 appearance:
@@ -31,6 +35,7 @@ marketing:
 # Site header
 
 header:
+  theme_picker: true
   navbar:
     enable: true
     align: l
@@ -76,10 +81,10 @@ features:
     gravatar: false
     shape: circle
   comment:
-    provider: 'disqus'
+    provider: ''
     disqus:
-      shortname: 'awatts18'
-      show_count: true
+      shortname: ''
+      show_count: false
     commento:
       url: ''
     giscus:
