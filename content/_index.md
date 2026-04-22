@@ -6,42 +6,33 @@ date: 2026-04-21
 type: landing
 
 sections:
-  # Developer Hero - Gradient background with name, role, social, and CTAs
-  - block: dev-hero
-    id: hero
+  - block: resume-biography-3
     content:
+      # Choose a user profile to display (a folder name within `content/authors/`)
       username: awatts
-      greeting: "Hi, I'm"
-      show_status: true
-      show_scroll_indicator: true
-      typewriter:
-        enable: false
-        # prefix: "I build"
-        # strings:
-        #   - "full-stack web apps"
-        #   - "scalable APIs"
-        #   - "beautiful UIs"
-        #   - "open source tools"
-        # type_speed: 70
-        # delete_speed: 40
-        # pause_time: 2500
-      cta_buttons:
-        - text: View My Work
-          url: "#projects"
-          icon: arrow-down
-        - text: Get In Touch
-          url: "#contact"
-          icon: envelope
+      text: ''
+      # Show a call-to-action button under your biography? (optional)
+      button:
+        text: Download CV
+        url: uploads/cv.pdf
+      headings:
+        about: ''
+        education: ''
+        interests: ''
     design:
-      style: centered
-      avatar_shape: circle
-      animations: true
+      # Use the new Gradient Mesh which automatically adapts to the selected theme colors
       background:
-        color:
-          light: "#fafafa"
-          dark: "#0a0a0f"
-      spacing:
-        padding: ["6rem", "0", "4rem", "0"]
+        gradient_mesh:
+          enable: true
+
+      # Name heading sizing to accommodate long or short names
+      name:
+        size: md # Options: xs, sm, md, lg (default), xl
+
+      # Avatar customization
+      avatar:
+        size: medium # Options: small (150px), medium (200px, default), large (320px), xl (400px), xxl (500px)
+        shape: circle # Options: circle (default), square, rounded
 
   # Filterable Portfolio - Alpine.js powered project filtering
   - block: portfolio
@@ -82,7 +73,7 @@ sections:
     id: posts
     content:
       title: Recent Posts
-      subtitle: 'Thoughts on web development, tech, and more'
+      subtitle: 'TK TK TK'
       text: ''
       filters:
         folders:

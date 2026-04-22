@@ -34,14 +34,12 @@ interests:
 education:
   - degree: B.A. Linguistics and Computer Science & Engineering
     institution: The Ohio State University
-    start: 2001-07-01
-    end: 2005-06-06
+    end: 2005
     summary: |
       Computational linguistics and AI focused double major
   - degree: M.A. Linguistics
     institution: The Ohio State University
-    start: 2005-07-01
-    end: 2006-06-06
+    end: 2006
     summary: |
       Computational linguistics focused completion of Linguistics BA/MA
 
@@ -59,25 +57,25 @@ experience:
     summary: |
       Programming and lab management
 
-skills: []
-#   - name: Development
-#     items:
-#       - label: TypeScript
-#         level: 5
-#       - label: React
-#         level: 5
-#       - label: Node.js
-#         level: 5
-#       - label: Python
-#         level: 4
-#   - name: DevOps
-#     items:
-#       - label: Docker
-#         level: 4
-#       - label: AWS
-#         level: 4
-#       - label: CI/CD
-#         level: 5
+skills:
+  - name: Development
+    items:
+      # - label: TypeScript
+      #   level: 5
+      # - label: React
+      #   level: 5
+      # - label: Node.js
+      #   level: 5
+      - label: Python
+        level: 4
+  # - name: DevOps
+  #   items:
+  #     - label: Docker
+  #       level: 4
+  #     - label: AWS
+  #       level: 4
+  #     - label: CI/CD
+  #       level: 5
 
 languages:
   - name: English
